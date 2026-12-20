@@ -36,6 +36,10 @@ depoimentos são fictícios.
 |---|---|
 | <img src="docs/prints/eventos-desktop.png" alt="Agenda de eventos" width="480"/> | <img src="docs/prints/galeria-desktop.png" alt="Galeria com filtros" width="480"/> |
 
+| Reservas (desktop) | Reservas (celular) |
+|---|---|
+| <img src="docs/prints/reservas-desktop.png" alt="Formulário de reserva no desktop" width="480"/> | <img src="docs/prints/reservas-mobile.png" alt="Formulário de reserva no celular" width="200"/> |
+
 ## Arquitetura
 
 ```mermaid
