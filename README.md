@@ -4,6 +4,12 @@ Projeto pessoal que nasceu como o site de um parque de kart e virou uma **plataf
 white-label**: um único código atende vários clientes (tenants), cada um com **seu próprio
 banco, marca e módulos**. Esta é a **vitrine**; o código é privado.
 
+## Para quem
+
+Pequenos negócios de lazer e alimentação (parque de kart, lanchonete, espaço de eventos) que
+precisam de um site com agenda, reservas e cardápio sem contratar um sistema caro, e de um painel
+simples para atualizar tudo sozinhos.
+
 ## O que ele faz
 
 - **Site + painel administrativo** por cliente, com marca, tema e conteúdo próprios.
@@ -12,6 +18,23 @@ banco, marca e módulos**. Esta é a **vitrine**; o código é privado.
   e painel de pedidos. A versão de demonstração usa **pedidos e pagamento simulados**, com selo
   "DEMO" e sem indexação em buscadores.
 - **PWA** instalável no celular.
+
+## Telas
+
+Capturas do **tenant de demonstração** ("Parque Demo Kart"): nomes, endereços, preços e
+depoimentos são fictícios.
+
+| Início (desktop) | Início (celular) |
+|---|---|
+| <img src="docs/prints/home-desktop.png" alt="Página inicial no desktop" width="480"/> | <img src="docs/prints/home-mobile.png" alt="Página inicial no celular" width="200"/> |
+
+| Cardápio (desktop) | Cardápio (celular) |
+|---|---|
+| <img src="docs/prints/cardapio-desktop.png" alt="Cardápio do delivery no desktop" width="480"/> | <img src="docs/prints/cardapio-mobile.png" alt="Cardápio do delivery no celular" width="200"/> |
+
+| Eventos | Galeria |
+|---|---|
+| <img src="docs/prints/eventos-desktop.png" alt="Agenda de eventos" width="480"/> | <img src="docs/prints/galeria-desktop.png" alt="Galeria com filtros" width="480"/> |
 
 ## Arquitetura
 
